@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071D49,50:E10600,100:F7C600&height=210&section=header&text=itsDavlix&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=CODE%20%7C%20SPEED%20%7C%20PASSION&descAlignY=60&descSize=17&animation=fadeIn" width="100%" />
@@ -295,4 +294,3 @@ For me, Messi represents creativity, consistency, talent and the ability to make
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071D49,50:E10600,100:F7C600&height=120&section=footer" width="100%" />
 
 </div>
-```
